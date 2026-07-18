@@ -6,6 +6,15 @@
 #include <thread>
 #include <vector>
 
+/**
+ * @brief Thread pool that executes work items asynchronously.
+ *
+ * @tparam O The output type produced by each task.
+ * @tparam I The input type passed to each task handler.
+ *
+ * Each worker consumes values of type I, runs the provided function,
+ * and produces results of type O.
+ */
 template<typename O, typename I>
 class AsyncWorkerPool {
 public:
